@@ -150,7 +150,7 @@ scores:
         detail: _update() reverts with AddressIsBlocked if from or to is on BLOCKLIST, so every transfer, mint, burn and teleport of a listed address fails. This file is identical, apart from a trailing newline, to the Sourcify source of the deployed implementation 0x857a…c748.
         checked_at: "2026-10-09"
         recheck: gh api "repos/kbizikav/zERC20/contents/contracts/src/zERC20.sol?ref=b890773cf9d2ce0499181cc25989530862695980" --jq .content | base64 -d | sed -n 187,196p
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://sourcify.dev/server/v2/contract/56/0x847b6E2dBB28A3a163C6e0fcA9B0222b9C1E4Df9
@@ -162,7 +162,7 @@ scores:
         check:
           call: "0x8da5cb5b"
           expect: "0x00000000000000000000000043010855b94e65e77679fe81af2047719f67b1fa"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://sourcify.dev/server/v2/contract/56/0x43010855B94e65e77679FE81af2047719F67B1fa
@@ -174,7 +174,7 @@ scores:
         check:
           call: "0xe75235b8"
           expect: "0x0000000000000000000000000000000000000000000000000000000000000003"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://sourcify.dev/server/v2/contract/8453/0x6b4AafEb7746e13aAebd750418f6E9CfED6EE1c8
@@ -185,7 +185,7 @@ scores:
         check:
           call: "0x5c975abb"
           expect: "0x0000000000000000000000000000000000000000000000000000000000000000"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: documented
         kind: document
         url: https://zerc20.gitbook.io/zerc20/for-users/faq
@@ -210,7 +210,7 @@ scores:
         path: contracts/src/Verifier.sol
         detail: proveTransferRoot() is gated by onlyAllowedProver, which requires msg.sender to be in an owner-managed allowlist (setAllowedProver L775-L780). Teleports verify against roots recorded only by this function or relayed from the Hub.
         checked_at: "2026-10-09"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://sourcify.dev/server/v2/contract/8453/0x6b4AafEb7746e13aAebd750418f6E9CfED6EE1c8
@@ -236,7 +236,7 @@ scores:
         path: contracts/src/Verifier.sol
         detail: Root proving is restricted to allowlisted provers, so the provider can stop new payments from becoming redeemable.
         checked_at: "2026-10-09"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: documented
         kind: document
         url: https://zerc20.gitbook.io/zerc20/for-developers/indexer-api
@@ -269,7 +269,7 @@ scores:
         path: contracts/src/zERC20.sol
         detail: Address filtering sits in the token's _update(), which is the settlement layer.
         checked_at: "2026-10-09"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: documented
         kind: document
         url: https://zerc20.gitbook.io/zerc20/for-users/faq
@@ -323,7 +323,7 @@ scores:
         check:
           slot: "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"
           expect: "0x000000000000000000000000857afa597b87513df9b2317a60677a617a6ac748"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://sourcify.dev/server/v2/contract/8453/0x6b4AafEb7746e13aAebd750418f6E9CfED6EE1c8
@@ -334,7 +334,7 @@ scores:
         check:
           slot: "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"
           expect: "0x0000000000000000000000006b4aafeb7746e13aaebd750418f6e9cfed6ee1c8"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
     finding: >-
       Most of the zBNB contracts are verified on Sourcify, but the Verifier implementation, which every redeem calls, is not verified on BNB Chain. Its bytecode matches a verified deployment on Base. BscScan blocked automated access, and we did not bypass it. The official repository is not public, so there is no build script from a provider-published commit. Judgment call: 1 rather than 2, because one settlement contract is unverified on this chain.
     provider_response: null
@@ -413,7 +413,7 @@ scores:
         detail: Business Source License 1.1, Licensor zERC20, no Additional Use Grant, Change Date 2030-04-08, Change License GPL-2.0-or-later. The deployed zERC20.sol and Verifier.sol carry SPDX BUSL-1.1 in their Sourcify source; Blocklist, Hub and LiquidityManager are MIT.
         checked_at: "2026-10-09"
         recheck: curl -s --max-time 30 https://sourcify.dev/server/v2/contract/56/0x857afA597B87513df9B2317A60677A617a6Ac748?fields=sources | jq -r '.sources["src/zERC20.sol"].content' | head -1
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
     finding: >-
       The token and Verifier source is BUSL-1.1 with no additional use grant, so production use of a fork needs a commercial licence until 2030. The required root prover and indexer are not public. Scored 0: required components are closed, and the core contracts are source-available only.
     provider_response: null
@@ -439,7 +439,7 @@ scores:
         path: contracts/src/Verifier.sol
         detail: The prover allowlist is set by the owner; no open alternative can post roots to the deployed Verifier.
         checked_at: "2026-10-09"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: documented
         kind: document
         url: https://zerc20.gitbook.io/zerc20/for-developers/architecture
@@ -579,7 +579,7 @@ scores:
         check:
           call: "0x8da5cb5b"
           expect: "0x00000000000000000000000043010855b94e65e77679fe81af2047719f67b1fa"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: documented
         kind: document
         url: https://zerc20.gitbook.io/zerc20/for-developers/architecture
@@ -608,7 +608,7 @@ scores:
         check:
           slot: "0x4a204f620c8c5ccdca3fd54d003badd85ba500436a431f0cbda4f558c93c34c8"
           expect: "0x0000000000000000000000000000000000000000000000000000000000000000"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
       - tier: verified
         kind: onchain
         url: https://app.safe.global/home?safe=bnb:0xb6d8B261948B097069eF926475cbB6dd698DafCa
@@ -619,7 +619,7 @@ scores:
         check:
           call: "0xe75235b8"
           expect: "0x0000000000000000000000000000000000000000000000000000000000000003"
-        confirmed_at: 2026-11-30
+        confirmed_at: 2026-12-07
     finding: >-
       All core contracts are UUPS proxies upgradeable at once by two 3-of-4 Safes that share the same undisclosed EOA signers. There is no timelock and no notice channel. Neither Safe has a module or a guard. Scored 1: multisig admin, no timelock.
     provider_response: null
@@ -702,7 +702,7 @@ availability:
       quote: (e.g., North Korea, Iran, Syria)
       detail: The Terms and Conditions define Restricted Countries and require users to warrant they are not residents of them.
       checked_at: "2026-10-09"
-      confirmed_at: 2026-11-30
+      confirmed_at: 2026-12-07
     - tier: documented
       kind: document
       url: https://app.zerc20.io/
