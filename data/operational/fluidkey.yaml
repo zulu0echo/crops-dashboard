@@ -22,27 +22,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -68,27 +68,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -114,38 +114,38 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
   B9.1:
-    status: absent
+    status: evidenced
     value:
-      summary: none
+      summary: some
       repos:
         - repo: fluidkey/fluidkey-stealth-account-kit
-          ok: false
-          detail: no branch rules visible (classic branch protection is not readable without push access)
+          ok: true
+          detail: "rules: deletion, non_fast_forward, pull_request"
         - repo: fluidkey/fluidkey-earn-module
           ok: false
           detail: no branch rules visible (classic branch protection is not readable without push access)
@@ -159,28 +159,28 @@ facts:
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/rules/branches/main
-        detail: "fluidkey/fluidkey-stealth-account-kit: no branch rules visible (classic branch protection is not readable without push access)"
-        checked_at: 2026-12-07
+        detail: "fluidkey/fluidkey-stealth-account-kit: rules: deletion, non_fast_forward, pull_request"
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/rules/branches/main
         detail: "fluidkey/fluidkey-earn-module: no branch rules visible (classic branch protection is not readable without push access)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/rules/branches/main
         detail: "fluidkey/sara: no branch rules visible (classic branch protection is not readable without push access)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/rules/branches/main
         detail: "fluidkey/fluidkey-hydrator: no branch rules visible (classic branch protection is not readable without push access)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -206,27 +206,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: 3 workflow file(s)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: no .github/workflows"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: no .github/workflows"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: 1 workflow file(s)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -252,27 +252,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -298,27 +298,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -329,7 +329,7 @@ facts:
       repos:
         - repo: fluidkey/fluidkey-stealth-account-kit
           ok: true
-          detail: "latest tags: v1.1.1, v1.1.0, v1.0.1"
+          detail: "latest tags: v1.1.3, v1.1.2, v1.1.1"
         - repo: fluidkey/fluidkey-earn-module
           ok: false
           detail: no tags
@@ -343,28 +343,28 @@ facts:
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/tags
-        detail: "fluidkey/fluidkey-stealth-account-kit: latest tags: v1.1.1, v1.1.0, v1.0.1"
-        checked_at: 2026-12-07
+        detail: "fluidkey/fluidkey-stealth-account-kit: latest tags: v1.1.3, v1.1.2, v1.1.1"
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/tags
         detail: "fluidkey/fluidkey-earn-module: no tags"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/tags
         detail: "fluidkey/sara: no tags"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/tags
         detail: "fluidkey/fluidkey-hydrator: no tags"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -375,7 +375,7 @@ facts:
       repos:
         - repo: fluidkey/fluidkey-stealth-account-kit
           ok: false
-          detail: 1 of 10 recent commits signed
+          detail: 2 of 10 recent commits signed
         - repo: fluidkey/fluidkey-earn-module
           ok: false
           detail: 0 of 10 recent commits signed
@@ -389,28 +389,28 @@ facts:
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/commits?per_page=10
-        detail: "fluidkey/fluidkey-stealth-account-kit: 1 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        detail: "fluidkey/fluidkey-stealth-account-kit: 2 of 10 recent commits signed"
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/commits?per_page=10
         detail: "fluidkey/fluidkey-earn-module: 0 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/commits?per_page=10
         detail: "fluidkey/sara: 0 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/commits?per_page=10
         detail: "fluidkey/fluidkey-hydrator: 1 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -436,27 +436,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: 10 release(s) with notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: no changelog or release notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: no changelog or release notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: no changelog or release notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -482,27 +482,27 @@ facts:
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-stealth-account-kit/contents/?ref=main
         detail: "fluidkey/fluidkey-stealth-account-kit: contribution section in README"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-earn-module/contents/?ref=main
         detail: "fluidkey/fluidkey-earn-module: none found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/sara/contents/?ref=main
         detail: "fluidkey/sara: none found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/fluidkey/fluidkey-hydrator/contents/?ref=main
         detail: "fluidkey/fluidkey-hydrator: none found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending

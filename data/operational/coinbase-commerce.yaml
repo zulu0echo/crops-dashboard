@@ -59,7 +59,7 @@ licences:
       detail: The Bermuda Monetary Authority's register of regulated entities lists two Coinbase affiliates (Coinbase Bermuda Limited and Coinbase Bermuda Services Limited, both Class F digital asset business licences) and no entry for Coinbase Bermuda Technologies Limited.
       checked_at: 2026-10-09
       quote: Coinbase Bermuda Services Limited
-      confirmed_at: 2026-12-07
+      confirmed_at: 2026-12-14
     - tier: documented
       kind: document
       url: https://web.archive.org/web/20260930113606/https://www.coinbase.com/legal/commerce/terms-of-service
@@ -171,7 +171,7 @@ maturity:
         detail: Statuspage incidents feed, 50 incidents from 2021-01-06 to 2026-03-20; listed here are those since 2024 (the onchain-protocol period) with impact above none.
         checked_at: 2026-10-09
         quote: Delayed Payment Confirmation
-        confirmed_at: 2026-12-07
+        confirmed_at: 2026-12-14
     note: "Service incidents only; no security incident or loss of payment funds was found. Searched: the Commerce status page feed, the protocol repo (no SECURITY file, no advisories) and the org SECURITY.md. The 2025 Coinbase customer data incident concerned Coinbase retail accounts and is not recorded for Commerce; no Commerce primary source mentions it."
     checked_at: 2026-10-09
     assessed_by: AI research agent (operational), 2026-10-09
@@ -199,7 +199,7 @@ maturity:
         detail: CDP migration guide from the Commerce Charge API to the Checkouts API (undated page).
         checked_at: 2026-10-09
         quote: Migrate from Commerce Charge API to the Checkouts API
-        confirmed_at: 2026-12-07
+        confirmed_at: 2026-12-14
     refs:
       - criterion: O1
         index: 0
@@ -227,7 +227,7 @@ volume:
   assessed_by: AI research agent (operational), 2026-10-09
   review:
     status: pending
-  reason: "not computed on 2026-12-07: eth_getLogs: request limit reached"
+  reason: "not computed on 2026-12-14: eth_getLogs: request limit reached"
 facts:
   B2.1:
     status: absent
@@ -248,21 +248,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): no security policy file"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -304,21 +304,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): scanning step in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): no scanning config or workflow step found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -348,14 +348,14 @@ facts:
         detail: Public status page with email and SMS subscription.
         checked_at: 2026-10-09
         quote: Coinbase Commerce Status
-        confirmed_at: 2026-12-07
+        confirmed_at: 2026-12-14
       - tier: documented
         kind: document
         url: https://status.commerce.coinbase.com/api/v2/incidents.json
         detail: Incident feed with update texts.
         checked_at: 2026-10-09
         quote: Donations on Commerce Unavailable
-        confirmed_at: 2026-12-07
+        confirmed_at: 2026-12-14
     checked_at: 2026-10-09
     assessed_by: AI research agent (operational), 2026-10-09
     review:
@@ -370,7 +370,7 @@ facts:
         detail: Migration guide contrasts the Commerce X-CC-Api-Key header with the Checkouts API's bearer token with a CDP API key.
         checked_at: 2026-10-09
         quote: Switch from API key to JWT Bearer tokens
-        confirmed_at: 2026-12-07
+        confirmed_at: 2026-12-14
     refs:
       - criterion: S5
         index: 1
@@ -458,21 +458,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): no deployment configuration"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -495,21 +495,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/rules/branches/master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): rules: deletion, non_fast_forward, pull_request, required_status_checks, required_signatures, required_linear_history"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/rules/branches/main
         detail: "coinbase/onchainkit (archived): rules: deletion, non_fast_forward, pull_request, required_status_checks, required_signatures, required_linear_history"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/rules/branches/master
         detail: "coinbase/coinbase-commerce-php (archived): rules: deletion, non_fast_forward, pull_request, required_status_checks, required_signatures, required_linear_history"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -532,21 +532,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no .github/workflows"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): 14 workflow file(s)"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): no .github/workflows"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -569,21 +569,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): test command in a workflow"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -606,21 +606,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): coverage tooling referenced"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -643,21 +643,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/tags
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no tags"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/tags
         detail: "coinbase/onchainkit (archived): latest tags: v0.38.2, v0.38.1, v0.38.0"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/tags
         detail: "coinbase/coinbase-commerce-php (archived): latest tags: v1.0.1, v1.0.0, 1.0.11"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -680,21 +680,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/commits?per_page=10
         detail: "coinbase/commerce-onchain-payment-protocol (archived): 4 of 8 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/commits?per_page=10
         detail: "coinbase/onchainkit (archived): 10 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/commits?per_page=10
         detail: "coinbase/coinbase-commerce-php (archived): 7 of 10 recent commits signed"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -717,21 +717,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): no changelog or release notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): 6 release(s) with notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): 1 release(s) with notes"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
@@ -754,21 +754,21 @@ facts:
         kind: api
         url: https://api.github.com/repos/coinbase/commerce-onchain-payment-protocol/contents/?ref=master
         detail: "coinbase/commerce-onchain-payment-protocol (archived): none found"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/onchainkit/contents/?ref=main
         detail: "coinbase/onchainkit (archived): contribution section in README"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
       - tier: verified
         kind: api
         url: https://api.github.com/repos/coinbase/coinbase-commerce-php/contents/?ref=master
         detail: "coinbase/coinbase-commerce-php (archived): contribution section in README"
-        checked_at: 2026-12-07
+        checked_at: 2026-12-14
         recheck: GITHUB_TOKEN=... node scripts/repo-facts.mjs <slug>
-    checked_at: 2026-12-07
+    checked_at: 2026-12-14
     assessed_by: repo-facts bot (scripts/repo-facts.mjs)
     review:
       status: pending
